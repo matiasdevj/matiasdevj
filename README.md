@@ -2,7 +2,7 @@
 
 **`Backend Developer - JAVA`**
 
-Me chamo André Matias, tenho 21 anos. Atualmente, cursando Sistemas de Informação na PUC-MG. Atuo como Desenvolvedor Backend Jr com Java, SpringBoot, MySQL, PostgreSQL na Drogaria Araujo S.A. Empresa onde iniciei como Estagiário de CiberSegurança e migrei para o desenvolvimento, onde me encontro hoje.
+Me chamo André Matias, tenho 21 anos. Atualmente, cursando Sistemas de Informação na PUC-MG. Atuo como Desenvolvedor Backend Pl com Java, SpringBoot, MySQL, PostgreSQL na Drogaria Araujo S.A. Empresa onde iniciei como Estagiário de CiberSegurança e migrei para o desenvolvimento, onde me encontro hoje.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/andr%C3%A9-matias-181020239/">
